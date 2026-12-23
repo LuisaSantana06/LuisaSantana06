@@ -15,7 +15,7 @@
   <img src="assets/juego-de-mia.webp" width="100%" alt="El juego de Mía en movimiento: una perrita de pan sale de una caja con forma de hornito, se baña, come pollito, juega con su osito, duerme, atrapa un platillo en el parque y la cuidan de unos perritos golosos. Al final sale su certificado de adopción.">
 </picture>
 
-Mi primer videojuego: una mascota virtual en pixel art. Mía es mitad perrita, mitad pan, y hay que cuidarla hasta ganar su certificado de adopción.
+Una mascota virtual en pixel art. Mía es mitad perrita, mitad pan, y hay que cuidarla hasta ganar su certificado de adopción.
 
 **Hecho con:** HTML, CSS y JavaScript · **Código:** privado
 
