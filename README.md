@@ -19,6 +19,17 @@ Una mascota virtual en pixel art. Mía es mitad perrita, mitad pan, y hay que cu
 
 **Hecho con:** HTML, CSS y JavaScript · **Código:** privado
 
+### Agenda Peludos
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/agenda-peludos-quieta.webp">
+  <img src="assets/agenda-peludos.webp" width="100%" alt="Agenda Peludos en movimiento: un cliente pide una cita para su perrita Luna, mira cómo va la visita de otra mascota, el negocio confirma la cita en su agenda, el cliente califica con cinco estrellas y el negocio cambia los colores de su página.">
+</picture>
+
+Una agenda para veterinarias y spas de mascotas. El cliente pide su cita y califica su experiencia; el negocio organiza su día y le pone sus colores y su logo.
+
+**Hecho con:** HTML, CSS y JavaScript · **Código:** privado
+
 <a href="https://github.com/LuisaSantana06/adivina-el-numero">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/juego-movil.svg">
